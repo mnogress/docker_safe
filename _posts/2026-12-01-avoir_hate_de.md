@@ -93,6 +93,12 @@ document.addEventListener('DOMContentLoaded', () => {
 * **発音のポイント：**
   * *hâte* は有音の *h* のため、前の *J'ai* とリエゾンせず「ジェ・アット」と区切ります。
   * *semaine* の最初の *e* は弱く発音されるか脱落し、「スメーヌ」のように聞こえます。
+* **avoir の活用表とポイントの復習は↓**
+    <div class="new-post-item">
+      <a href="/français/conjugaison/avoir_phrase_ref/">
+     🎧そのまま覚えるフランス語の文例 ～ avoir ～
+      </a>
+    </div>
 
 ---
 
