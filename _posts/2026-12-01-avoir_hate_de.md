@@ -1,6 +1,6 @@
 ---
 layout: single
-title: そのまま覚える avoir hâte de｜「〜を楽しみにしている」の定番表現
+title: そのまま覚える avoirの定番表現 avoir hâte de 不定詞｜「〜を楽しみにしている」
 header:
   overlay_image: images/header_fr59_1280by336.png
   overlay_filter: rgba(107, 74, 43, 0.33)
