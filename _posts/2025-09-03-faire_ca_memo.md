@@ -19,8 +19,8 @@ sidebar:
   nav: "docs"
 category: [français, conjugaison]
 tag: ["French", "フランス語学習"]
-date: 2026-03-17
-last_modified_at : 2026-03-23 15:30:00
+date: 2026-12-08
+last_modified_at : 2026-12-08 15:30:00
 excerpt: 
  フランス語の重要動詞 faire（〜する）の活用・使い方を、例文と音声で体系的に整理したページです。現在形・過去分詞に加え、現在分詞 faisant とジェロンディフ en faisant の用法（〜しながら／〜によって）も詳しく解説。スポーツ・家事・天気など日常でよく使う表現、よくある熟語、発音のコツまでまとめて学べます。
 
@@ -79,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
-### faire の基本事項
+### 1. faire の基本事項
 
 「faire」のような重要な動詞は、口頭練習と並行して活用の基本を押さえることで、理解と応用力がぐっと深まります。
 以下が活用表です。ここでは、不定詞・現在形・現在分詞・過去分詞を紹介しています。　ポイントは以下になります。
@@ -254,7 +254,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 
-### 動詞 faire の使い方：口から覚えるフレーズ集
+### 2. 動詞 faire の使い方：口から覚えるフレーズ集
 
 活用のポイントに沿ったフレーズ集です。フレーズごとに「主語＋動詞」をリズムで覚えましょう。　　
 
@@ -430,7 +430,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </main>
 
-### 動詞 faire の使い方：日常的な行動・活動を言うときの冠詞のつけ方
+### 3. 動詞 faire の使い方：日常的な行動・活動を言うときの冠詞のつけ方
 
 <span class="bleu">faire + du/de la + スポーツ名</span> で「〜をする」という意味になります。スポーツ名の前に冠詞が必要になる点が日本語話者には難しいポイントです。
 
@@ -539,9 +539,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 
-### 現在分詞・ジェロンディフの使い方（faisant）
+### 4. 現在分詞・ジェロンディフの使い方（faisant）
 
-#### 1. ジェロンディフ
+#### 4-1. ジェロンディフ
 
 en faisant：〜しながら／〜することで〜しながら  という動作の同時性・手段を表現します。
 
@@ -557,7 +557,7 @@ en faisant：〜しながら／〜することで〜しながら  という動�
                 </button>
     </span>
 
-#### 2. 現在分詞（faisant：〜している／〜なので）
+#### 4-2. 現在分詞（faisant：〜している／〜なので）
 
 - Une fenetre <span class="bleu2">faisant</span> face au jardin.<br><span class="gris_p">ユヌ・フネットル・フザン・ファス・オ・ジャルダン</span><br><span class="noir07">庭に面している窓。</span>
 - <span class="bleu2">Faisant</span> partie de l'equipe, il doit s'entrainer.<br><span class="gris_p">フザン・パルティ・ドゥ・レキップ、イル・ドワ・サントレネ</span><br><span class="noir07">チームの一員なので（一員であり）、彼は練習しなければならない。</span>
@@ -570,7 +570,7 @@ en faisant：〜しながら／〜することで〜しながら  という動�
                 </button>
     </span>
 
-#### 3. よく使う表現
+#### 4-3. よく使う表現
 - faisant partie de...<br><span class="gris_p">フザン・パルティ・ドゥ</span><br><span class="noir07">～の一部である、～に所属している。</span>
 - faisant face a...<br><span class="gris_p">フザン・ファス・ア</span><br><span class="noir07">～に直面している、～に面している</span>
 - <span class="player">
@@ -582,9 +582,64 @@ en faisant：〜しながら／〜することで〜しながら  という動�
                 </button>
     </span>
 
-#### 4. 発音のコツ
+#### 4-4. 発音のコツ
 **faisant**：カタカナでは「フザン」に近いですが、最後の「ン」は口を閉じず、鼻から音を抜くイメージで言うとかっこいいです。
 en faisant：前の「en（アン）」とつなげて「**アンフザン**」と一気に読みます。
+
+
+### 5. 使役動詞としての使い方（faire + 不定詞：～させる）
+
+**faire + 動詞の原形（不定詞）** の形で、「（人に）～させる」「（物を）～してもらう」という**使役**の意味を表します。
+英語の *make / have / let + 人 + 動詞の原形* にあたる表現ですが、フランス語では **faire の直後に動詞の原形を置く（語順が英語と逆になる）** のが最大の特徴です。
+
+#### 5-1. 基本のパターン（自動詞・目的語がない場合）
+
+**faire + 動詞の原形 + 人** の語順で、「（人）に～させる」となります。
+
+* **Il fait rire tout le monde.**<br><span class="gris_p">
+  イル・フェ・リール・トゥ・ル・モンド</span><br>
+  <span class="gris_p">彼はみんなを笑わせる。（英：He makes everyone laugh.）</span>
+* **Tu me fais peur !**
+  <br><span class="gris_p">チュ・ム・フェ・プール！</span><br>
+  <span class="gris_p">君は私を怖がらせる！（＝驚かさないでよ！ / 英：You scare me!）</span>
+* **Faites entrer le client, s'il vous plaît.**<br><span class="gris_p">
+  フェット・アントレ・ル・クリヤン、シル・ヴ・プレ</span><br>
+  <span class="gris_p">お客様を中にお通ししてください（入らせてあげてください）。</span>
+
+#### 5-2. 「誰に・何を」させるか言うパターン（他動詞の場合）
+
+後ろの動詞が目的語（「何を」）をとる場合、「誰に」の部分は **à + 人**（代名詞なら **lui / leur**）で表します。
+
+* **Elle fait manger des légumes à son fils.**<br><span class="gris_p">
+  エル・フェ・マンジェ・デ・レギューム・ア・ソン・フィス</span><br>
+  <span class="gris_p">彼女は息子に野菜を食べさせる。</span>
+* **Je vais lui faire visiter Paris.**<br><span class="gris_p">
+  ジュ・ヴェ・リュイ・フェール・ヴィジテ・パリ</span><br>
+  <span class="gris_p">私は彼（彼女）にパリを案内してあげるつもりだ。</span>
+
+#### 5-3. 日常会話でそのまま使える定番フレーズ
+
+使役の文法を意識しなくても、そのまま口から出せるようにしておくと非常に便利な表現です。
+
+* **Je vous fais visiter ?**<br><span class="gris_p">
+  ジュ・ヴ・フェ・ヴィジテ？</span><br>
+  <span class="gris_p">（部屋や街などを）ご案内しましょうか？ </span>
+* **Fais-moi voir !**<br><span class="gris_p">
+  フェ・モワ・ヴォワール！</span><br>
+  <span class="gris_p">私に見せて！（英：Let me see!） </span>
+* **Je me fais couper les cheveux.**<br><span class="gris_p">
+  ジュ・ム・フェ・クペ・レ・シュヴー</span><br>
+  <span class="gris_p">私は髪を切ってもらう。（※「se faire + 動詞の原形」で「（自分を）～してもらう」という受け身に近いニュアンスになります）</span>
+* **Ça fait plaisir !**<br><span class="gris_p">
+  サ・フェ・プレズィール！</span><br>
+  <span class="gris_p">それは嬉しいね！（直訳：それは喜びを湧かせる）</span>
+
+#### 5-4. つまずきやすいポイント
+
+* **語順のルール：** 英語のように *faire + 人 + 動詞* にはならず、**faire と次の動詞は必ずセット（隣り合わせ）** に置きます。
+* **発音のコツ（faire + 母音）：** 「Faites entrer（フェット・アントレ）」のように、faire の活用形の後ろに母音で始まる動詞が来るときは、**リエゾン（音をつなげる）** して滑らかに発音すると自然です。
+
+
 
 ### まとめ
 
@@ -592,7 +647,8 @@ en faisant：前の「en（アン）」とつなげて「**アンフザン**」�
 <ul>
 <li>faire は不規則動詞で、現在形の発音が似ているため注意</li>  
 <li>天気・スポーツ・家事など、日常会話で非常に頻繁に使われる</li>  
-<li>例文と音声で「使われる場面」をセットで覚えると定着しやすい</li> 
+<li>例文と音声で「使われる場面」をセットで覚えると定着しやすい</li>
+<li>フランス語では <strong>faire の直後に動詞の原形を置く（語順が英語と逆になる）</strong></li> 
 </ul>
 </main>
 
